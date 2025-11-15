@@ -1,0 +1,9 @@
+dlib
+opencv-python
+scipy
+pywin32
+SpeechRecognition
+scikit-learn
+numpy
+requests
+pyttsx3
